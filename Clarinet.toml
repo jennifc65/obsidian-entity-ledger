@@ -1,0 +1,23 @@
+[project]
+name = "obsidian-entity-ledger"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+cache_dir = "/home/runner/workspace/obsidian-entity-ledger/./.requirements"
+boot_contracts = ["pox", "costs-v2", "bns"]
+[contracts.obsidian-entity-ledger]
+path = "contracts/obsidian-entity-ledger.clar"
+
+[repl]
+costs_version = 2
+parser_version = 2
+
+[repl.analysis]
+passes = ["check_checker"]
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
